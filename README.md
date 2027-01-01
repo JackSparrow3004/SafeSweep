@@ -26,7 +26,7 @@
 
 ---
 
-## Official Storefronts (All 4 Live — Instant License Delivery)
+## Official Storefronts (All 5 Live — Instant License Delivery)
 
 | Storefront | Offer | Link |
 | :--- | :--- | :--- |
