@@ -34,6 +34,7 @@
 | **itch.io** | **$9.99 One-Time** (Windows, macOS & Linux + Instant Key) | [docuforge.itch.io/safesweep](https://docuforge.itch.io/safesweep) |
 | **Payhip** | **$9.99 One-Time** (Full Package ZIP + Instant Key) | [payhip.com/b/OxvYN](https://payhip.com/b/OxvYN) |
 | **Whop** | **$9.99 One-Time** + **40% Affiliate Program** | [whop.com/docuforge-studio/docuforge-safesweep](https://whop.com/docuforge-studio/docuforge-safesweep/) |
+| **Microsoft Store** | **SafeSweep (LIVE — Free Trial, Zero SmartScreen)** | [apps.microsoft.com/detail/9NBQ0NFFPFS2](https://apps.microsoft.com/detail/9NBQ0NFFPFS2) |
 
 > **Also by DocuForge Studio:** Need to turn long videos & 2-speaker podcasts into viral 9:16 Shorts offline? Check out [DocuForge ClipCut Pro](https://github.com/JackSparrow3004/DocuForge-ClipCut-Pro).
 
